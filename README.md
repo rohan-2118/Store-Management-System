@@ -25,12 +25,12 @@ A desktop GUI application for managing two types of stores — **Departments** a
 
 ## Project Structure
 
-
+```
 ├── Store.java       # Base class: common store attributes and behavior
 ├── Department.java  # Extends Store: product pricing and discount logic
 ├── Retailer.java     # Extends Store: VAT pricing and loyalty point logic
 └── StoreGUI.java     # Swing GUI that ties everything together (entry point)
-
+```
 
 ### Class Overview
 
